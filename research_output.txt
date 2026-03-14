@@ -1,0 +1,71 @@
+---Research Output ---
+Timestamp: 2026-03-14 19:49:02
+
+2026 Formula 1 Regulations — Explanation
+
+Overview
+The 2026 regulations represent one of the most significant resets in modern F1: they alter the power unit architecture, 
+revise aerodynamics and car design priorities, introduce new on-track energy-management systems (replacing DRS), 
+extend sustainability requirements (including fully sustainable fuels), and adjust financial rules to change how 
+teams develop and operate.
+
+Power Unit
+- Fundamental reset of the power unit to substantially increase the contribution from electrical systems versus the 
+internal-combustion engine. The regulations increase energy-storage and energy-recovery emphasis, with teams 
+required to harvest and deploy more electrical energy during racing. The new rules are intended to reduce 
+complexity/cost of some ICE components, encourage new manufacturers to enter, and ensure the championship 
+supports powertrains aligned with road-car electrification.
+- Mandatory use of fully sustainable fuels for the combustion component.
+- Technical and sporting measures to control PU development cost and to allow multiple suppliers 
+to compete (simplified/standard interfaces and restrictions on some complex subsystems).
+
+On-track energy systems and overtaking aids
+- DRS (Drag Reduction System) is removed. It is replaced by a set of energy-based 
+tools: “Boost” (a driver-available higher-power setting), “Harvest” (the central energy-recovery process) 
+and “Overtake Mode”.
+- Overtake Mode is an activation-based aid that provides an extra energy boost to help passes. 
+It can be used only within sporting constraints (for example, activation when a chasing car is within a 
+specific proximity/detection window to the car ahead) rather than being an always-available open-circuit aero 
+device like DRS.
+
+Aerodynamics and chassis
+- Aerodynamic regulations are revised to balance reduced reliance on highly sensitive wake-affected wings 
+and to promote closer racing. The 2026 rule changes further the intent of earlier ground-effect era rules 
+with additional controls and some standardised items to limit costly bespoke development and to make cars 
+less dependent on aerodynamic “dirty air” characteristics.
+- Teams must redesign cars to meet new aero, cooling and packaging targets; the rules include new dimensional 
+and geometric constraints and some standard components to reduce development cost.
+
+Financial and sporting regulations
+- The F1 cost cap (base operational limit) was raised for 2026 relative to earlier seasons 
+(reported increase to approximately $215M for a full season), alongside clarifications about 
+what is included/excluded to keep spending sustainable while reflecting inflation and new regulatory demands.
+- Sporting rules were updated to govern how energy aids are used in race and qualifying 
+(times when Boost or Overtake Mode can be deployed, conditions for harvesting and deployment, 
+and how the systems are monitored).
+
+Sustainability and manufacturer strategy
+- Requirement to run fully sustainable fuels for the combustion portion of the power unit, 
+plus a stronger emphasis on electric power use — part of F1’s long-term plan to stay relevant 
+to road-car technology and to reduce the sport’s lifecycle emissions.
+- The power unit rules and cost-control measures are expressly designed to encourage new 
+manufacturers (EV/ICE hybrid specialists and traditional OEMs) to invest in F1 powertrains.
+
+Practical impact
+- Expect different power delivery characteristics (more electrical torque/boost windows), 
+new strategic layers around energy harvesting and deployment, and different car development 
+paths as teams adapt to the new aero and PU constraints.
+- On-track: fewer DRS-style straight-line aero wake effects; overtakes will increasingly 
+depend on tactical energy deployment (Overtake Mode/Boost), slipstreaming and traditional racecraft.
+
+Sources
+(See the attached source list saved alongside this explanation.)
+
+Notes and caveats
+- The rules are technical and were shaped over several World Motor Sport Council and 
+working-group meetings; different documents (FIA technical/sporting regulations, F1 technical briefings) 
+provide the precise, binding text and exact numeric limits. The paragraphs above summarise the principal 
+changes and their intended effects without reproducing verbatim regulatory clauses.
+- For technical implementation details and legally binding articles, consult the FIA’s 
+published 2026 Power Unit and Sporting/Technical Regulations documents and the official 
+Formula 1 technical explainer pages.
